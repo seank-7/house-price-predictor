@@ -221,3 +221,11 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+### CUSTOM ADDED ####
+
+# Jupyter config files
+*.jupyterlab-workspace
+.jupyter
+.ipynb_checkpoints
+.virtual_documents
